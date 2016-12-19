@@ -12,6 +12,8 @@ Requirements
 
 reqs .... Goes here or on a separate file under the NAPP tree?
 
+We do need to specify non-pip reqs (e.g. RRD) somewhere and this seems to be a good place. For python/pip reqs, I think we should keep requirements.txt and avoid duplicating its content for maintainability issues. We can refer the file here (user can view it with one click in GitHub) and, if needed, we can parse it and display all dependencies in napp-server.
+
 ######
 Usage
 ######
