@@ -1,19 +1,15 @@
 ########
 Overview
 ########
-*****************
-Problem addressed
-*****************
-lorem ipsum....
 
-*****************
-Proposed solution
-*****************
-small descriptions on how this napp solves the above given problem.
+[problem addressed here]
+
+[Proposed solution here (small descriptions on how this napp solves the above given problem)]
 
 ############
 Requirements
 ############
+
 reqs .... Goes here or on a separate file under the NAPP tree?
 
 ######
@@ -31,23 +27,11 @@ Non-rest interaction
 ********************
 Does this napp allow the user to interact with it without the API endpoints structure? (Does it have any kind of methods os something like that that can be directly used through the CLI?
 
-##################
-REST API ENDPOINTS
-##################
-** Separate file? API.rst ? API.json ?
-If it is on a separate file (json) it would enable us to join all endpoints from all napps into a centralized section of controller endpoints. It would also allow us to have a 'REST API' box on the napps.kytos.io interface for example.
+########
+REST API
+########
 
-##########
-Developers
-##########
-
-info for developers
-
-
-*******
-Testing
-*******
-testing informations ....
+Small paragraph to explain what kind of information we provide via REST. And all detailed information should be on separated dir structure.
 
 ####################
 Advanced information
